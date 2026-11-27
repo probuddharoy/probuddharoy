@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I am Aws Certified Solutions Architect and a recent Btech Graduate. Currently looking for jobs and building new projects to showcase my skills
+
 <!--
 **probuddharoy/probuddharoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
